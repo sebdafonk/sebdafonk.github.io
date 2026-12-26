@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://sebdafonk.github.io/assets/social.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/dafonk-icon.svg?v=a5cd9a3c" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=68f1eaae">
+  <link rel="stylesheet" href="style.css?v=784fa86b">
   <script src="strings.js?v=33dc4319" defer></script>
 </head>
 <body>
@@ -110,10 +110,19 @@
         </article>
 
         <article class="card" id="fretchord">
-          <img class="shot" src="assets/fretchord.webp?v=878b38a0" width="1600" height="1030" loading="lazy" alt="FRETCHORD: dark metal front with a fretboard of note and chord pads, the Am7 diagram on an amber screen and four knobs">
+          <fieldset class="fronts">
+            <legend class="sr">FRETCHORD front</legend>
+            <input class="sr" type="radio" name="fretchord-front" id="fretchord-dark" checked>
+            <input class="sr" type="radio" name="fretchord-front" id="fretchord-light">
+            <div class="stack">
+              <img class="shot" src="assets/fretchord.webp?v=878b38a0" width="1600" height="1030" loading="lazy" alt="FRETCHORD: dark metal front with a fretboard of note and chord pads, the Am7 diagram on an amber screen and four knobs">
+              <img class="shot" src="assets/fretchord-light.webp?v=a0dda89d" width="1600" height="1030" loading="lazy" alt="FRETCHORD in light aluminium, with the chord Am7">
+            </div>
+            <div class="pick"><label for="fretchord-dark">Dark</label><label for="fretchord-light">Light</label></div>
+          </fieldset>
           <div class="body">
             <div class="name"><h3>FRETCHORD</h3><span>v1.4.0, early release</span></div>
-            <p>Hold the root, hit the chord. Two pads become a full guitar voicing, strummed string by string and sent as MIDI to any instrument. Ready for Akai Fire, keyboards and 8×8 pads, on a metal front in the accent colour you like.</p>
+            <p>Hold the root, hit the chord. Two pads become a full guitar voicing, strummed string by string and sent as MIDI to any instrument. Ready for Akai Fire, keyboards and 8×8 pads. The front comes in dark or light metal.</p>
             <ul class="tags" aria-label="Formats"><li>VST3</li><li>JSFX</li><li>Windows</li></ul>
             <a class="btn" href="https://github.com/sebdafonk/Fretchord/raw/main/downloads/FretChord-VST3-Windows.zip" aria-label="Download for Windows: FRETCHORD">Download for Windows</a>
             <div class="links"><a href="https://github.com/sebdafonk/Fretchord/raw/main/downloads/FretChord-JSFX.zip" aria-label="FRETCHORD: JSFX for Reaper">JSFX for Reaper</a><a href="https://github.com/sebdafonk/Fretchord/blob/main/downloads/FretChord-Manual.pdf" aria-label="FRETCHORD: Manual (PDF)">Manual (PDF)</a><a href="https://github.com/sebdafonk/Fretchord" aria-label="FRETCHORD: Source">Source</a></div>
@@ -121,7 +130,7 @@
         </article>
 
         <article class="card" id="m2m">
-          <img class="shot window" src="assets/m2m.webp?v=9f5f92f0" width="780" height="671" loading="lazy" alt="M2M: a small window with a drop area, output folder, options and a Convert button">
+          <div class="win"><img class="shot window" src="assets/m2m.webp?v=9f5f92f0" width="780" height="671" loading="lazy" alt="M2M: a small window with a drop area, output folder, options and a Convert button"></div>
           <div class="body">
             <div class="name"><h3>M2M</h3><span>v1.0.0</span></div>
             <p>Turns the patterns of your Maschine kits into MPC patterns and MIDI files, swing included. Drop your library folders in, choose where to save, click Convert.</p>
