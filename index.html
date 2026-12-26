@@ -70,7 +70,16 @@
         </div>
         <div class="grid">
         <article class="card" id="hexadeca">
-          <img class="shot" src="assets/hexadeca.webp" width="1665" height="1112" loading="lazy" alt="HEXADECA: amber waveform screen, six encoders, crossfader and step grid">
+          <fieldset class="fronts">
+            <legend class="sr">HEXADECA front</legend>
+            <input class="sr" type="radio" name="hexadeca-front" id="hexadeca-dark" checked>
+            <input class="sr" type="radio" name="hexadeca-front" id="hexadeca-light">
+            <div class="stack">
+              <img class="shot" src="assets/hexadeca.webp" width="1665" height="1112" loading="lazy" alt="HEXADECA: amber waveform screen, six encoders, crossfader and step grid">
+              <img class="shot" src="assets/hexadeca-light.webp" width="1665" height="1112" loading="lazy" alt="HEXADECA in light aluminium, with the 16 pads">
+            </div>
+            <div class="pick"><label for="hexadeca-dark">Dark</label><label for="hexadeca-light">Light</label></div>
+          </fieldset>
           <div class="body">
             <div class="name"><h3>HEXADECA</h3><span>v0.1.0</span></div>
             <p>A 16-track sampler and step sequencer. Lock any parameter to any step, slice and stretch your samples, then morph between 16 scenes with the crossfader. The front comes in dark or light metal.</p>
@@ -81,7 +90,16 @@
         </article>
 
         <article class="card" id="drizzle">
-          <img class="shot" src="assets/drizzle.webp" width="1650" height="1100" loading="lazy" alt="DRIZZLE: dark metal front with eight engines, a black screen showing an LFO wave, four knobs, seven effects, a tape and a keyboard">
+          <fieldset class="fronts">
+            <legend class="sr">DRIZZLE front</legend>
+            <input class="sr" type="radio" name="drizzle-front" id="drizzle-dark" checked>
+            <input class="sr" type="radio" name="drizzle-front" id="drizzle-light">
+            <div class="stack">
+              <img class="shot" src="assets/drizzle.webp" width="1650" height="1100" loading="lazy" alt="DRIZZLE: dark metal front with eight engines, a black screen showing an LFO wave, four knobs, seven effects, a tape and a keyboard">
+              <img class="shot" src="assets/drizzle-light.webp" width="1650" height="1100" loading="lazy" alt="DRIZZLE with its light metal front">
+            </div>
+            <div class="pick"><label for="drizzle-dark">Dark</label><label for="drizzle-light">Light</label></div>
+          </fieldset>
           <div class="body">
             <div class="name"><h3>DRIZZLE</h3><span>Web app</span></div>
             <p>A playful synth with eight sound engines, seven effects and an LFO for each engine, on a metal front in dark or light. In the browser it is a whole pocket studio with an 8-track tape.</p>
