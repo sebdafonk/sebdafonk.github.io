@@ -172,7 +172,7 @@ footer p { max-width: 720px; }
 @media (max-width: 560px) {
   .top { gap: 12px; }
   .top img { width: 40px; height: 40px; }
-  .top nav { gap: 0 14px; font-size: 12px; }
+  .top nav { flex: 1 0 100%; gap: 0 18px; font-size: 12px; }
   .top { position: relative; }
   .top nav .donate { position: absolute; top: 20px; right: 24px; padding: 10px 14px; }
   .top nav .gh { display: none; }
