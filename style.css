@@ -139,6 +139,15 @@ button.btn { border: 0; cursor: pointer; }
 .acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 @media (max-width: 760px) { .album { grid-template-columns: minmax(0, 1fr); } .acts .btn { flex: 1 1 220px; } }
 
+/* Friends */
+.friends { padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.friends a { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 8px clamp(32px, 5vw, 72px); align-items: center; padding: clamp(28px, 3.6vw, 48px) 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.who { grid-row: span 2; font: 700 clamp(30px, 5.2vw, 68px)/1.1 var(--mono); letter-spacing: -.03em; color: var(--pale); }
+.what { align-self: end; color: var(--text); }
+.where { align-self: start; font: 400 13px/1.6 var(--mono); color: #C9A9FF; text-decoration: underline; text-underline-offset: 4px; }
+.friends a:hover .who, .friends a:hover .where { color: var(--lilac); }
+@media (max-width: 760px) { .friends a { grid-template-columns: minmax(0, 1fr); } .who { grid-row: auto; } }
+
 /* Install */
 .install { padding-block: clamp(64px, 7vw, 96px); }
 .install h2 { margin-bottom: 40px; }
@@ -164,7 +173,8 @@ footer p { max-width: 720px; }
   .top { gap: 12px; }
   .top img { width: 40px; height: 40px; }
   .top nav { gap: 0 14px; font-size: 12px; }
-  .top nav .donate { padding-inline: 12px; }
+  .top { position: relative; }
+  .top nav .donate { position: absolute; top: 20px; right: 24px; padding: 10px 14px; }
   .top nav .gh { display: none; }
   .intro .btn { width: 100%; }
   .strings { height: 190px; }
