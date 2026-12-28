@@ -143,6 +143,8 @@ button.btn { border: 0; cursor: pointer; }
 .friends { padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .friends a { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 8px clamp(32px, 5vw, 72px); align-items: center; padding: clamp(28px, 3.6vw, 48px) 0; border-bottom: 1px solid var(--line); text-decoration: none; }
 .who { grid-row: span 2; font: 700 clamp(30px, 5.2vw, 68px)/1.1 var(--mono); letter-spacing: -.03em; color: var(--pale); }
+.who img { width: min(100%, var(--w)); height: auto; transition: opacity .2s; }
+.friends a:hover img { opacity: .8; }
 .what { align-self: end; color: var(--text); }
 .where { align-self: start; font: 400 13px/1.6 var(--mono); color: #C9A9FF; text-decoration: underline; text-underline-offset: 4px; }
 .friends a:hover .who, .friends a:hover .where { color: var(--lilac); }
