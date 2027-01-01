@@ -150,6 +150,24 @@ button.btn { border: 0; cursor: pointer; }
 .friends a:hover .who, .friends a:hover .where { color: var(--lilac); }
 @media (max-width: 760px) { .friends a { grid-template-columns: minmax(0, 1fr); } .who { grid-row: auto; } }
 
+/* Detail pages (software/) */
+.product h1 { margin-bottom: 8px; overflow-wrap: anywhere; font-size: clamp(40px, 9vw, 120px); }
+.product .lead { max-width: 760px; margin-top: 20px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.3; font-weight: 500; color: var(--pale); text-wrap: balance; }
+.product .acts { margin-top: 28px; }
+.product .links { margin-top: 8px; }
+.product .strings { height: 160px; margin-top: 16px; }
+.show { max-width: 1100px; margin: 0 auto; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.shot.full { aspect-ratio: auto; object-fit: contain; }
+.show.win .shot { max-height: 620px; }
+.facts-head { margin-top: clamp(48px, 6vw, 72px); }
+.software .cols ul, .install .cols ul { padding-left: 20px; display: grid; gap: 10px; }
+.screens { padding-top: 0; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 28px; }
+.gallery figure { margin: 0; background: var(--violet); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.gallery img { width: 100%; height: auto; }
+.gallery figcaption { padding: 14px 18px; font-size: 16px; }
+.licence { margin-top: 14px; }
+
 /* Install */
 .install { padding-block: clamp(64px, 7vw, 96px); }
 .install h2 { margin-bottom: 40px; }
